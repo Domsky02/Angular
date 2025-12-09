@@ -1,0 +1,12 @@
+<div class="random-box">
+  <h3>Generator (Max: {{ max }})</h3>
+  <button (click)="generateNumber()">Losuj liczbę</button>
+
+  <div *ngIf="hasGenerated" style="margin-top: 10px;">
+    <strong>Wylosowano: {{ currentValue }}</strong>
+
+    <p [class.green-text]="isLow" [class.red-text]="!isLow">
+      {{ message }}
+    </p>
+  </div>
+</div>
