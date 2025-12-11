@@ -1,0 +1,7 @@
+<h2>Szczegóły</h2>
+@if (person) {
+  <p>Imię: {{ person.firstName }}</p>
+  <p>Nazwisko: {{ person.familyName }}</p>
+  <p>Adres: {{ person.address.city }}, {{ person.address.street }}</p>
+}
+<a routerLink="">Powrót</a>

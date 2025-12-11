@@ -1,9 +1,0 @@
-.list-container {
-  max-width: 400px;
-  margin: 0 auto;
-  text-align: left;
-  border: 1px solid #ddd;
-  padding: 20px;
-}
-.input-group { display: flex; gap: 10px; margin-bottom: 10px; }
-.delete-link { color: red; margin-left: 10px; cursor: pointer; text-decoration: none; }
